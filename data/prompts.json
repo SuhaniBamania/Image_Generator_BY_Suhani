@@ -1,0 +1,15 @@
+{
+  "description": "Small sample of prompts inspired by public Stable Diffusion prompt datasets (Kaggle: stable-diffusion-prompts, Hugging Face: diffusers/prompts). Use these to test the pipeline before wiring up the full dataset.",
+  "sample_prompts": [
+    { "prompt": "a serene mountain lake at sunrise, mist over the water", "style": "photorealistic" },
+    { "prompt": "a futuristic city skyline at night with flying cars", "style": "cyberpunk" },
+    { "prompt": "a cozy cabin in a snowy forest, warm light in the windows", "style": "oil-painting" },
+    { "prompt": "a fox wearing a tiny wizard hat, portrait", "style": "digital-art" },
+    { "prompt": "an old lighthouse on a rocky cliff during a storm", "style": "watercolor" },
+    { "prompt": "a girl reading a book under a cherry blossom tree", "style": "anime" },
+    { "prompt": "a steampunk airship flying above Victorian London", "style": "digital-art" },
+    { "prompt": "a bowl of fresh fruit on a rustic wooden table", "style": "photorealistic" },
+    { "prompt": "a dragon curled asleep on a pile of gold coins", "style": "digital-art" },
+    { "prompt": "an astronaut floating above Earth, view from space", "style": "photorealistic" }
+  ]
+}
